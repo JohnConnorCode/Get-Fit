@@ -1,0 +1,52 @@
+{
+  "name": "The Floor",
+  "short_name": "The Floor",
+  "description": "A personal discipline operating system for daily command.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "categories": ["health", "productivity", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Emergency",
+      "short_name": "Break",
+      "description": "Open emergency intervention mode.",
+      "url": "/?screen=emergency"
+    },
+    {
+      "name": "Log Today",
+      "short_name": "Log",
+      "description": "Open daily command log.",
+      "url": "/?screen=log"
+    },
+    {
+      "name": "Evidence Log",
+      "short_name": "Evidence",
+      "description": "Review the record when belief collapses.",
+      "url": "/?screen=evidence"
+    }
+  ]
+}

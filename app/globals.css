@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  background: #090909;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: #090909;
+}
+
+body {
+  min-height: 100dvh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(212, 180, 74, 0.16), transparent 28rem),
+    radial-gradient(circle at 90% 10%, rgba(185, 28, 28, 0.1), transparent 22rem),
+    linear-gradient(135deg, #090909 0%, #11100d 48%, #090909 100%);
+  color: #f5f1e8;
+  font-family: Aptos, "Segoe UI", "Helvetica Neue", sans-serif;
+  overscroll-behavior-y: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+body::before {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(rgba(212, 180, 74, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 180, 74, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+  content: "";
+  mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #d4b44a;
+  color: #090909;
+}
+
+@media (display-mode: standalone) {
+  body {
+    user-select: none;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main {
+    animation: command-enter 420ms ease-out both;
+  }
+}
+
+@keyframes command-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
